@@ -34,7 +34,7 @@ In meiner Architekturarbeit setze ich **AI-Assistenten** mit klaren Leitplanken 
 ![Domain Driven Design](https://img.shields.io/badge/Domain_Driven_Design-blue) ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-blue) ![Event Driven Architecture](https://img.shields.io/badge/Event_Driven_Architecture-blue)
 
 **Methoden**  
-![Agile Collaboration](https://img.shields.io/badge/Agile_Collaboration-grey) ![Coaching / Training](https://img.shields.io/badge/Coaching,_Training-grey) ![Doc as Code](https://img.shields.io/badge/Doc_as_Code-grey) ![Clean Code](https://img.shields.io/badge/Clean_Code-grey) ![Architektur Kommunikation](https://img.shields.io/badge/Architektur_Kommunikation-grey)
+![Agile Collaboration](https://img.shields.io/badge/Agile_Collaboration-grey) ![Coaching / Training](https://img.shields.io/badge/Coaching,_Training-grey) ![Doc as Code](https://img.shields.io/badge/Doc_as_Code-grey) ![Clean Code](https://img.shields.io/badge/Clean_Code-grey) ![Architektur Kommunikation](https://img.shields.io/badge/Architektur_Kommunikation-grey) ![Künstliche Intelligenz (KI)](https://img.shields.io/badge/Künstliche_Intelligenz-grey)
 
 **Plattform & Auslieferung**  
 ![Docker / Kubernetes](https://img.shields.io/badge/Docker,_Kubernetes-yellowgreen) ![Helm](https://img.shields.io/badge/Helm-yellowgreen) ![CI/CD Pipelines (Jenkins / GitLab / GitHub)](https://img.shields.io/badge/CI_CD,_Pipelines_Jenkins_GitLab_GitHub-yellowgreen) ![AWS / Azure](https://img.shields.io/badge/AWS_Azure-yellowgreen)
