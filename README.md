@@ -7,7 +7,9 @@ Initiator des Open-Source-Projektes → <https://github.com/docs-as-code-toolkit
 
 **Profil**
 
-Seit über **30 Jahren** arbeite ich in der Softwareentwicklung mit einem Schwerpunkt auf der **Architektur und Integration komplexer Anwendungssysteme**.
+Ich unterstütze Teams bei der Architektur und Integration komplexer Softwaresysteme. Meine Schwerpunkte sind **verteilte, prozessorientierte Anwendungen** und **nachvollziehbare Architekturentscheidungen**. Dafür entwickle und erprobe ich auch Arbeitsweisen, mit denen **KI-Agenten auf einem versionierten Projektkontext** arbeiten und ihre Ergebnisse **gegen Anforderungen und Architektur geprüft** werden. Das Ziel: Architekturwissen bleibt erhalten, wenn Personen oder Agenten wechseln, Änderungen lassen sich gegen bestehende Entscheidungen prüfen, und Qualitätsanforderungen werden überprüfbar. Wie das in der Praxis aussieht, beschreibe ich in der Artikelserie [KI in der Architekturarbeit](https://dieterbaier.eu/articles/ai/ai-serie.html).
+
+Seit fast **40 Jahren** arbeite ich in der Softwareentwicklung.
 
 Meine Laufbahn begann als Softwareentwickler und führte über internationale Integrationsprojekte zum **Softwarearchitekten und IT-Consultant**. In den 1990er-Jahren war ich für **Uniquare (damals Genesis)** als **Systemintegrator und technischer Coach** bei Bankenprojekten in **Südafrika, Moskau und Kuala Lumpur** im Einsatz.
 
@@ -16,8 +18,6 @@ Heute unterstütze ich Unternehmen bei der Gestaltung und Umsetzung **verteilter
 **Seit 2020** unterstütze ich meine Kolleg:Innen beim **Training zum iSAQB Certified Software Architect - Foundation Level**, wann immer ein Trainer gebraucht wird.
 
 Zudem beschäftige ich mich zunehmend mit **Nachhaltigkeit in der Softwarearchitektur**, insbesondere mit den **Auswirkungen von IT-Systemen auf Energieverbrauch und Umwelt**.
-
-In meiner Architekturarbeit setze ich **AI-Assistenten** mit klaren Leitplanken ein: **Anforderungen, Architekturentscheidungen und Qualitätskriterien** liegen **versioniert im Repository** und sind die Arbeitsgrundlage der Agenten. Die Umsetzung prüft ein **getrenntes Review** gegen diese Artefakte, nicht die Sitzung, die sie erstellt hat.
 
 **Kenntnisse**
 
@@ -34,7 +34,7 @@ In meiner Architekturarbeit setze ich **AI-Assistenten** mit klaren Leitplanken 
 ![Domain Driven Design](https://img.shields.io/badge/Domain_Driven_Design-blue) ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-blue) ![Event Driven Architecture](https://img.shields.io/badge/Event_Driven_Architecture-blue)
 
 **Methoden**  
-![Agile Collaboration](https://img.shields.io/badge/Agile_Collaboration-grey) ![Coaching / Training](https://img.shields.io/badge/Coaching,_Training-grey) ![Doc as Code](https://img.shields.io/badge/Doc_as_Code-grey) ![Clean Code](https://img.shields.io/badge/Clean_Code-grey) ![Architektur Kommunikation](https://img.shields.io/badge/Architektur_Kommunikation-grey) ![Künstliche Intelligenz (KI)](https://img.shields.io/badge/Künstliche_Intelligenz-grey)
+![Agile Collaboration](https://img.shields.io/badge/Agile_Collaboration-grey) ![Coaching / Training](https://img.shields.io/badge/Coaching,_Training-grey) ![Doc as Code](https://img.shields.io/badge/Doc_as_Code-grey) ![Clean Code](https://img.shields.io/badge/Clean_Code-grey) ![Architektur Kommunikation](https://img.shields.io/badge/Architektur_Kommunikation-grey) ![KI-gestützte Architekturarbeit](https://img.shields.io/badge/KI—​gestützte_Architekturarbeit-grey)
 
 **Plattform & Auslieferung**  
 ![Docker / Kubernetes](https://img.shields.io/badge/Docker,_Kubernetes-yellowgreen) ![Helm](https://img.shields.io/badge/Helm-yellowgreen) ![CI/CD Pipelines (Jenkins / GitLab / GitHub)](https://img.shields.io/badge/CI_CD,_Pipelines_Jenkins_GitLab_GitHub-yellowgreen) ![AWS / Azure](https://img.shields.io/badge/AWS_Azure-yellowgreen)
