@@ -1,23 +1,23 @@
 # Dieter Baier
 
-**Software Architekt \| Integration, Architektur & Dokumentation**
+**Softwarearchitekt & IT-Consultant \| Integration, KI-gestützte Architekturarbeit & nachhaltige Software**
 
 ![Docs-as-Code Toolkit](https://img.shields.io/badge/Docs_as_Code-Toolkit-blue)  
 Initiator des Open-Source-Projektes → <https://github.com/docs-as-code-toolkit>
 
 **Profil**
 
-Ich unterstütze Teams bei der Architektur und Integration komplexer Softwaresysteme. Meine Schwerpunkte sind **verteilte, prozessorientierte Anwendungen** und **nachvollziehbare Architekturentscheidungen**. Dafür entwickle und erprobe ich auch Arbeitsweisen, mit denen **KI-Agenten auf einem versionierten Projektkontext** arbeiten und ihre Ergebnisse **gegen Anforderungen und Architektur geprüft** werden. Das Ziel: Architekturwissen bleibt erhalten, wenn Personen oder Agenten wechseln, Änderungen lassen sich gegen bestehende Entscheidungen prüfen, und Qualitätsanforderungen werden überprüfbar. Wie das in der Praxis aussieht, beschreibe ich in der Artikelserie [KI in der Architekturarbeit](https://dieterbaier.eu/articles/ai/ai-serie.html).
+Ich unterstütze Teams bei der Architektur und Integration komplexer Softwaresysteme – vom Entwurf bis zur Umsetzung. Meine Schwerpunkte sind **verteilte, prozessorientierte Anwendungen** und **nachvollziehbare Architekturentscheidungen**. KI nutze ich dabei als Assistenten, nicht als Ersatz für Architekturverantwortung: Agenten arbeiten auf einem **versionierten Projektkontext**, und ihre Ergebnisse werden **gegen Anforderungen und Architektur geprüft** – auch durch ein Review, das unabhängig von der Umsetzung läuft. So bleibt Architekturwissen erhalten, wenn Personen oder Agenten wechseln. Wie das in der Praxis aussieht, beschreibe ich in der Artikelserie [KI in der Architekturarbeit](https://dieterbaier.eu/articles/ai/ai-serie.html).
 
-Seit fast **40 Jahren** arbeite ich in der Softwareentwicklung.
+Seit **1989** arbeite ich in der Softwareentwicklung – zunächst als Entwickler, später auch als Consultant.
 
-Meine Laufbahn begann als Softwareentwickler und führte über internationale Integrationsprojekte zum **Softwarearchitekten und IT-Consultant**. In den 1990er-Jahren war ich für **Uniquare (damals Genesis)** als **Systemintegrator und technischer Coach** bei Bankenprojekten in **Südafrika, Moskau und Kuala Lumpur** im Einsatz.
+Ab Mitte der 1990er-Jahre war ich für **Uniquare (damals Genesis)** als **Systemintegrator, Entwickler und technischer Coach** in internationalen Bankenprojekten in **Südafrika, Kuala Lumpur und Moskau** im Einsatz.
 
-Heute unterstütze ich Unternehmen bei der Gestaltung und Umsetzung **verteilter, prozessorientierter Systeme** mit Fokus auf **Domain-Driven-Design, Clean Architecture, Event-Driven Architecture und nachhaltige Architekturdokumentation**.
+Seit Anfang der 2000er-Jahre entwerfe und baue ich als **Architekt und Entwickler** Integrationslösungen für verteilte Anwendungslandschaften im **Finanz-, Versicherungs- und Verwaltungssektor** – serviceorientiert ebenso wie **eventgetrieben**. Heute spielen dabei **Domain-Driven Design** und **Clean Architecture** eine wichtige Rolle.
 
 **Seit 2020** unterstütze ich meine Kolleg:Innen beim **Training zum iSAQB Certified Software Architect - Foundation Level**, wann immer ein Trainer gebraucht wird.
 
-Zudem beschäftige ich mich zunehmend mit **Nachhaltigkeit in der Softwarearchitektur**, insbesondere mit den **Auswirkungen von IT-Systemen auf Energieverbrauch und Umwelt**.
+Nachhaltigkeit ist für mich zuerst eine Haltung: Die Ressourcen dieser Welt dürfen nicht verschwendet werden, auch nicht in der IT. Seit 2022 arbeite ich bei **envite** als **Softwarearchitekt mit grünem Anspruch** – mit Ressourcenverbrauch als Architekturqualität und dem Ziel, Software **CO₂-effizienter** zu machen. Vielleicht kann ich am Ende sagen: „Ich habe der Welt mehr gegeben, als ich ihr genommen habe.“
 
 **Kenntnisse**
 
@@ -44,17 +44,17 @@ Zudem beschäftige ich mich zunehmend mit **Nachhaltigkeit in der Softwarearchit
 
 **Arbeitsweise**
 
+Ich mache mir gern die Finger schmutzig: Was ich mit einem agilen Team für den Kunden entwerfe, setze ich am liebsten auch gemeinsam mit ihm um. **Java** und sein Ökosystem sind die Welt, in der ich mich sicher bewege, und ich mag es, wenn Events durch einen **Kafka**-Backbone strömen.
+
 - Verbindung von **Architekturarbeit und praktischer Entwicklung**
 
-- **Pragmatischer Einsatz agiler Methoden**
+- **Agilität als Mindset**, nicht als Framework – Pragmatismus vor Prozesstreue
 
 - **Coaching und Wissensvermittlung** in Entwicklungsteams
 
 - **Nachhaltige Architekturdokumentation**
 
 Gute Software entsteht im **Dialog zwischen Technik, Fachbereich und Nutzern** – genau an dieser Schnittstelle sehe ich meine Rolle.
-
-Ich verbinde **Architekturarbeit, praktische Entwicklung und verständliche Dokumentation**, um **nachhaltige und wartbare Softwaresysteme** zu schaffen.
 
 **Persönliches Engagement**
 
