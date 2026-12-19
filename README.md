@@ -17,7 +17,7 @@ Seit Anfang der 2000er-Jahre entwerfe und baue ich als **Architekt und Entwickle
 
 **Seit 2020** unterstütze ich meine Kolleg:Innen beim **Training zum iSAQB Certified Software Architect - Foundation Level**, wann immer ein Trainer gebraucht wird.
 
-Nachhaltigkeit ist für mich zuerst eine Haltung: Die Ressourcen dieser Welt dürfen nicht verschwendet werden, auch nicht in der IT. Seit 2022 arbeite ich bei **envite** als **Softwarearchitekt mit grünem Anspruch** – mit Ressourcenverbrauch als Architekturqualität und dem Ziel, Software **CO₂-effizienter** zu machen. Vielleicht kann ich am Ende sagen: „Ich habe der Welt mehr gegeben, als ich ihr genommen habe.“
+Nachhaltigkeit ist für mich zuerst eine Haltung: Die Ressourcen dieser Welt dürfen nicht verschwendet werden, auch nicht in der IT. Seit 2022 arbeite ich bei **envite** als **Softwarearchitekt mit grünem Anspruch** – mit Ressourcenverbrauch als Architekturqualität und dem Ziel, Software **CO₂-effizienter** zu machen. Vielleicht kann ich am Ende sagen: „Ich habe der Welt nicht mehr genommen, als sie mir gegeben hat.“
 
 **Kenntnisse**
 
