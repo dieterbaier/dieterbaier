@@ -99,6 +99,7 @@ Aus **persönlichen Gründen** liegt mir das Thema **Inklusion** besonders am He
 <td style="text-align: left;"><p><strong>Netzwerk</strong></p></td>
 <td style="text-align: left;"><ul>
 <li><p><a href="https://www.linkedin.com/in/brdietdidi/">linkedIn</a></p></li>
+<li><p><a href="https://hessen.social/@brdietdidi">Mastodon</a></p></li>
 <li><p><a href="https://github.com/dieterbaier">GitHub</a></p></li>
 <li><p><a href="https://sessionize.com/dieter-baier">Sessionize</a></p></li>
 <li><p><a href="https://gitlab.com/brdietdidi">GitLab</a></p></li>
